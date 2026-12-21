@@ -63,7 +63,7 @@ collaborative-de-ai-rewriting/
 ├── scripts/
 │   └── verify_fidelity.py      # 零依赖 Python 3 硬事实与 docx 安全巡检脚本
 ├── CHANGELOG.md                # 双语版本记录
-└── LICENSE                     # MIT 开源协议
+└── LICENSE                     # MITNC-1.0 许可证
 ```
 
 安装方式：将整个 `collaborative-de-ai-rewriting/` 目录放入支持 `SKILL.md` 的 AI 助手技能目录，或直接将 `SKILL.md` 内容作为自定义指令/项目规则粘贴加载。
@@ -103,3 +103,13 @@ python3 scripts/verify_fidelity.py --inspect-docx draft.docx
 ## 学术诚信与使用声明
 
 本工具旨在辅助作者提升中文书面语的清晰度、逻辑连贯性与自然度，保护原文事实与个人判断。它**不承诺**规避任何检测系统，也不替代作者本人的思考、实证与论证责任。在提交学术论文、课程作业或正式报告前，请作者亲自核验全部数据、引用与逻辑推论，并遵守所在机构关于 AI 辅助写作的披露与诚信规范。
+
+---
+
+## 许可证
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)（SPDX：`LicenseRef-MITNC-1.0`）：对除 Anthropic, PBC 及其关联方等被排除方外的所有人适用 MIT 式宽松条款；被排除方不获任何授权，详见 [LICENSE](LICENSE)。
+
+Copyright (c) 2026 Kevinjiangnan
