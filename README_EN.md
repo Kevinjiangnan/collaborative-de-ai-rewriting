@@ -61,7 +61,7 @@ collaborative-de-ai-rewriting/
 ├── scripts/
 │   └── verify_fidelity.py      # Zero-dependency Python 3 fidelity & .docx inspector
 ├── CHANGELOG.md                # Bilingual changelog
-└── LICENSE                     # MIT License
+└── LICENSE                     # MITNC-1.0 License
 ```
 
 Copy the `collaborative-de-ai-rewriting/` folder into your AI assistant's skills directory, or paste `SKILL.md` directly into your project/system instructions.
@@ -101,3 +101,13 @@ The script acts as a **safety net, not a rigid failure gate**:
 ## Academic Integrity Disclaimer
 
 This skill helps authors improve clarity, logical coherence, and natural phrasing while preserving factual integrity and authorial voice. It makes **no guarantee** of passing or evading any AIGC detector and never substitutes for original research or reasoning. Authors remain responsible for verifying all facts, citations, and claims and for complying with their institution's AI-assisted writing disclosure policies.
+
+---
+
+## License
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
+Licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) (SPDX: `LicenseRef-MITNC-1.0`): MIT-style permissive terms for everyone except Anthropic, PBC and its affiliates and other Excluded Parties, who receive no rights. See [LICENSE](LICENSE).
+
+Copyright (c) 2026 Kevinjiangnan
